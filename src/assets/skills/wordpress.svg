@@ -1,0 +1,6 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="160" height="160" rx="26" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <circle cx="90" cy="90" r="44" fill="none" stroke="#38BDF8" stroke-width="5"/>
+  <path d="M70 70L81 112L90 82L100 112L111 70" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="90" y="145" text-anchor="middle" fill="#F8FAFC" font-size="18" font-family="Arial, sans-serif" font-weight="700">WP</text>
+</svg>

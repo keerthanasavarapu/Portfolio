@@ -1,0 +1,9 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="160" height="160" rx="26" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <rect x="45" y="68" width="38" height="44" rx="10" fill="#2563EB"/>
+  <rect x="97" y="68" width="38" height="44" rx="10" fill="#2563EB"/>
+  <circle cx="83" cy="90" r="4" fill="#38BDF8"/>
+  <circle cx="97" cy="90" r="4" fill="#38BDF8"/>
+  <line x1="83" y1="90" x2="97" y2="90" stroke="#38BDF8" stroke-width="3"/>
+  <text x="90" y="142" text-anchor="middle" fill="#F8FAFC" font-size="20" font-family="Arial, sans-serif" font-weight="700">API</text>
+</svg>

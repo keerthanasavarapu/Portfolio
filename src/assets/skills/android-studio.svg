@@ -1,0 +1,7 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="160" height="160" rx="26" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <circle cx="90" cy="90" r="38" fill="#2563EB"/>
+  <path d="M76 74L90 61L104 74V98C104 106 98 112 90 112C82 112 76 106 76 98V74Z" fill="#38BDF8"/>
+  <path d="M82 92H98" stroke="#0F172A" stroke-width="4" stroke-linecap="round"/>
+  <text x="90" y="148" text-anchor="middle" fill="#F8FAFC" font-size="13" font-family="Arial, sans-serif" font-weight="700">ANDROID STUDIO</text>
+</svg>

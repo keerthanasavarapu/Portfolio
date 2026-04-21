@@ -1,0 +1,7 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="160" height="160" rx="26" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <rect x="52" y="70" width="76" height="54" rx="10" fill="#2563EB"/>
+  <path d="M65 70C65 56 74 48 90 48C106 48 115 56 115 70" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="90" cy="96" r="8" fill="#38BDF8"/>
+  <text x="90" y="148" text-anchor="middle" fill="#F8FAFC" font-size="12" font-family="Arial, sans-serif" font-weight="700">APP SIGNING</text>
+</svg>

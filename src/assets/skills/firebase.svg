@@ -1,0 +1,7 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="160" height="160" rx="26" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <path d="M90 45L120 126L90 142L60 126L90 45Z" fill="#2563EB"/>
+  <path d="M90 45L120 126L90 104V45Z" fill="#38BDF8"/>
+  <path d="M60 126L90 104V142L60 126Z" fill="#1D4ED8"/>
+  <text x="90" y="156" text-anchor="middle" fill="#F8FAFC" font-size="11" font-family="Arial, sans-serif" font-weight="700">FIREBASE</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="160" height="160" rx="26" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <polygon points="72,58 122,90 72,122" fill="#38BDF8"/>
+  <circle cx="66" cy="90" r="18" fill="#2563EB"/>
+  <text x="90" y="148" text-anchor="middle" fill="#F8FAFC" font-size="16" font-family="Arial, sans-serif" font-weight="700">PLAY</text>
+</svg>

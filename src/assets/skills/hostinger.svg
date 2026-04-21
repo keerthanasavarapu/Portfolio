@@ -1,0 +1,5 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="160" height="160" rx="26" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <path d="M64 58H84V82H96V58H116V122H96V98H84V122H64V58Z" fill="#38BDF8"/>
+  <text x="90" y="148" text-anchor="middle" fill="#F8FAFC" font-size="13" font-family="Arial, sans-serif" font-weight="700">Hostinger</text>
+</svg>

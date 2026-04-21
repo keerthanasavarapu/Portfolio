@@ -1,0 +1,6 @@
+<svg width="180" height="180" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+  <rect x="10" y="10" width="160" height="160" rx="26" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.4"/>
+  <path d="M62 106C55 106 50 101 50 94C50 88 54 83 60 82C62 74 69 68 78 68C84 68 89 71 92 75C94 73 98 72 102 72C110 72 117 79 117 87C125 88 131 95 131 103C131 112 124 119 115 119H66C58 119 52 113 52 105" fill="#2563EB"/>
+  <circle cx="78" cy="88" r="10" fill="#38BDF8"/>
+  <text x="90" y="149" text-anchor="middle" fill="#F8FAFC" font-size="11" font-family="Arial, sans-serif" font-weight="700">G CLOUD</text>
+</svg>
